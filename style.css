@@ -1,0 +1,133 @@
+/* Dark Glassmorphism Theme for CryptoGuard */
+
+/* Background with subtle glowing orbs to emphasize the glass effect */
+body, .gradio-container {
+    background-color: #0f0f11 !important;
+    background-image: 
+        radial-gradient(circle at 15% 50%, rgba(70, 70, 70, 0.15) 0%, transparent 50%),
+        radial-gradient(circle at 85% 30%, rgba(100, 100, 100, 0.1) 0%, transparent 50%) !important;
+    background-attachment: fixed !important;
+    background-size: cover !important;
+    color: #e2e8f0 !important;
+}
+
+/* Ensure the main wrap is transparent to show the background */
+.gradio-container .main {
+    background: transparent !important;
+}
+
+/* The Glass Effect for all panels, boxes, and forms */
+.block, .panel, .form, fieldset, .box, .contain, .gr-box, .gr-panel, .gr-form, .gr-block {
+    background: rgba(30, 30, 35, 0.4) !important;
+    backdrop-filter: blur(16px) !important;
+    -webkit-backdrop-filter: blur(16px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.15) !important;
+    border-left: 1px solid rgba(255, 255, 255, 0.12) !important;
+    border-radius: 16px !important;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3) !important;
+}
+
+/* Input fields, textareas, and code editors */
+textarea, input[type="text"], input[type="password"], .cm-editor, .cm-scroller {
+    background: rgba(10, 10, 12, 0.6) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border-radius: 8px !important;
+    color: #f8fafc !important;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.2) !important;
+}
+
+textarea:focus, input:focus {
+    border-color: rgba(255, 255, 255, 0.3) !important;
+    outline: none !important;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Buttons */
+button.primary {
+    background: rgba(255, 255, 255, 0.1) !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    backdrop-filter: blur(8px) !important;
+    -webkit-backdrop-filter: blur(8px) !important;
+    color: white !important;
+    transition: all 0.3s ease !important;
+    border-radius: 8px !important;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+}
+
+button.primary:hover {
+    background: rgba(255, 255, 255, 0.2) !important;
+    box-shadow: 0 0 15px rgba(255,255,255,0.15) !important;
+    transform: translateY(-1px);
+}
+
+button.secondary {
+    background: rgba(0, 0, 0, 0.4) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    backdrop-filter: blur(8px) !important;
+    -webkit-backdrop-filter: blur(8px) !important;
+    color: #cbd5e1 !important;
+    border-radius: 8px !important;
+    transition: all 0.3s ease !important;
+}
+
+button.secondary:hover {
+    background: rgba(255, 255, 255, 0.08) !important;
+    border-color: rgba(255, 255, 255, 0.15) !important;
+}
+
+/* Chatbot Bubbles */
+.message-wrap {
+    background: transparent !important;
+}
+
+/* User message bubble */
+.message.user {
+    background: rgba(255, 255, 255, 0.08) !important;
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    color: #f1f5f9 !important;
+    border-radius: 16px 16px 0 16px !important;
+}
+
+/* Bot message bubble */
+.message.bot {
+    background: rgba(0, 0, 0, 0.4) !important;
+    border: 1px solid rgba(255, 255, 255, 0.05) !important;
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    color: #e2e8f0 !important;
+    border-radius: 16px 16px 16px 0 !important;
+}
+
+/* Markdown and Text Colors */
+h1, h2, h3, h4, h5, h6 {
+    color: #ffffff !important;
+    font-weight: 500 !important;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+p, span, div, label {
+    color: #cbd5e1 !important;
+}
+
+/* Links */
+a {
+    color: #94a3b8 !important;
+    text-decoration: none !important;
+    transition: color 0.2s;
+}
+a:hover {
+    color: #ffffff !important;
+    text-shadow: 0 0 8px rgba(255,255,255,0.3);
+}
+
+/* Code Syntax Highlighting Adjustments for Dark Theme */
+.cm-keyword { color: #c678dd !important; }
+.cm-def { color: #61afef !important; }
+.cm-variable { color: #e06c75 !important; }
+.cm-string { color: #98c379 !important; }
+.cm-comment { color: #7f848e !important; }
+.cm-number { color: #d19a66 !important; }
+.cm-operator { color: #56b6c2 !important; }
